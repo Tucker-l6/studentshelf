@@ -1483,7 +1483,7 @@ function openCheckout(c){
     ${receiptHTML(c)}
     <div class="paycard" style="margin-top:12px"><span class="cc"></span><div class="grow"><b>Demo card •••• 4242</b><div class="xs muted">Demo checkout. No card is charged.</div></div></div>
     <form id="payform" style="margin-top:14px"><button class="btn block ${c.kind === "rent" ? "rentbtn" : ""}" type="submit">${ui("lock")}Pay ${usd(c.total)}</button></form>
-    <p class="secure" style="margin-top:12px">${ui("shield","ico sm")}<span>When payments launch, cards will be processed by Stripe, and the Shelf will hold the money and release it to the ${c.kind === "rent" ? "lender" : "seller"} only after the handoff code is entered. Full refund if they don't show.</span></p>`);
+    <p class="secure" style="margin-top:12px">${ui("shield","ico sm")}<span>When payments launch, cards will be processed by Square. Your card is only authorized at checkout, then charged when the handoff code is entered and paid out to the ${c.kind === "rent" ? "lender" : "seller"}. If they don't show, the hold is released.</span></p>`);
 }
 function later(t, ms, fn){
   typing.add(t.id); if (route.name === "thread" && route.id === t.id) render();
