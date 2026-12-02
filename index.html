@@ -1281,7 +1281,7 @@ function viewProfile(){
     <div><div class="sechead" style="margin-top:0"><h2>Saved</h2></div>
       ${saved.length ? `<div class="list">${saved.map(row).join("")}</div>` : `<p class="muted small">Tap the heart on any listing to save it here.</p>`}</div>
     <div class="btnrow"><button class="btn ghost" data-act="signout">Sign out</button><button class="btn danger" data-act="reset">${pending === "__reset" ? "Tap again to reset" : "Clear my data"}</button></div>
-    <p class="xs muted">Your listings and messages are saved on this device. <a href="/terms/">Terms and Policies</a></p>
+    <p class="xs muted">Your listings and messages are saved on this device. <a href="terms/">Terms and Policies</a></p>
   </section>`;
 }
 function locked(title, text){
@@ -1346,7 +1346,7 @@ function openVerify(next){
       <label class="f"><span>School email</span><input class="inp" id="v-email" type="email" placeholder="you@babson.edu" autocomplete="email"></label>
       <p class="err" id="v-err" hidden></p>
       <button class="btn block" type="submit">Send code</button>
-      <p class="xs muted" style="text-align:center">By continuing you agree to the <a href="/terms/" target="_blank" rel="noopener">Terms and Policies</a>.</p>
+      <p class="xs muted" style="text-align:center">By continuing you agree to the <a href="terms/" target="_blank" rel="noopener">Terms and Policies</a>.</p>
     </form>`);
 }
 function openCode(info){
